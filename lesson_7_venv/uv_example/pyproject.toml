@@ -1,0 +1,25 @@
+[project]
+name = "uv-example"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+tool.uv.package = true
+dependencies = [
+    "mixer>=7.2.2",
+]
+
+[project.scripts]
+hello = "uv_example.app:hello"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["uv_example"]
+
+[dependency-groups]
+dev = [
+    "black>=25.1.0",
+]

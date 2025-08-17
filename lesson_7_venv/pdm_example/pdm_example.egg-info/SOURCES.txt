@@ -1,0 +1,6 @@
+pyproject.toml
+pdm_example/hello.py
+pdm_example.egg-info/PKG-INFO
+pdm_example.egg-info/SOURCES.txt
+pdm_example.egg-info/dependency_links.txt
+pdm_example.egg-info/top_level.txt
